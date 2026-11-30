@@ -15,9 +15,9 @@ A running app for wired XR glasses on Android XR that stands light on the real p
 
 - Android XR 기기용이며 GPS 위치가 필요합니다. / For Android XR devices; needs GPS location.
 - 앞을 보고 달리세요. 운전 중, 자전거, 비 오는 날에는 쓰지 마세요. / Keep your eyes on the path. Do not use it while driving, cycling or in the rain.
-- 스크린샷은 Android XR 에뮬레이터에서 실제 장소의 360° 사진 위에 띄운 것입니다. 글래스에서는 판의 검은 바탕이 비쳐 보입니다. / Screenshots: Android XR emulator over 360° photos of real places. On the glasses, the panels' black background is see-through.
-- 계정·광고·인앱 결제가 없습니다. 달리기 기록과 위치는 기기 안에만 있고, 앱이 보내는 것은 주변 장소를 받기 위한 지도 칸 번호뿐입니다(포함된 Google ARCore는 Google 개인정보처리방침에 따라 진단 정보 등을 Google로 보냅니다). / No account, ads or in-app purchases. Runs and location stay on the device; the app sends only a map cell number to download nearby places (the bundled Google ARCore sends diagnostics and similar data to Google under the Google Privacy Policy).
+- 스크린샷은 Android XR 에뮬레이터에서 찍은 앱 화면입니다. 검은 바탕은 안경에서는 렌즈 너머로 보이는 실제 풍경입니다. / Screenshots: the app on the Android XR emulator. On the glasses, the black is the real world seen through the lens.
+- 계정·광고·인앱 결제가 없습니다. 달리기 기록과 위치는 기기 안에만 있고, 앱이 보내는 것은 주변 장소를 받기 위한 지도 칸 번호뿐입니다. 분석·오류 보고 도구가 없습니다. / No account, ads or in-app purchases. Runs and location stay on the device; the app sends only a map cell number to download nearby places. No analytics or crash reporting.
 - 장소 데이터: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). 글꼴: IBM Plex Sans KR, [SIL Open Font License 1.1](https://openfontlicense.org). / Place data: © OpenStreetMap contributors, ODbL. Typeface: IBM Plex Sans KR, SIL Open Font License 1.1.
 - 장소 데이터베이스(칸 파일)는 ODbL 1.0으로 [data/](data/)에서 받을 수 있습니다. / The place database (the cell files) is available under ODbL 1.0 at [data/](data/).
 
-최종 수정 / Last updated: 2026-11-22
+최종 수정 / Last updated: 2026-11-30
