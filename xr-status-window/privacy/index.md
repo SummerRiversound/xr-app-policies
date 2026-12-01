@@ -1,26 +1,38 @@
 ---
 ---
 
-# 펀치 상태창 개인정보처리방침 / Privacy Policy
+<!--
+Publishing note (not shown on the page): the public page https://summerriversound.github.io/xr-app-policies/xr-status-window/privacy/
+must be republished from this file (build-policies.sh, which reads origin/main) before 1.1.0 is sent for review.
+data-safety.md 「근거」 confirmed on 2026-11-30 that the 1.1.0 release AAB has no ARCore SDK, so no ARCore paragraph;
+if a later bundle has one, add it first (arcore-data-safety.md, step 2).
+-->
 
-게시 주소 / URL: https://summerriversound.github.io/xr-app-policies/xr-status-window/privacy/ (앱 안의 「개인정보처리방침」 버튼이 여는 주소 / opened by the in-app "개인정보처리방침" button)
-시행일 / Effective: 2026-11-22
+# 상태창 개인정보처리방침 / Privacy Policy
+
+게시 주소 / URL: https://summerriversound.github.io/xr-app-policies/xr-status-window/privacy/ (앱의 「정보」 화면에 있는 「개인정보처리방침」이 여는 주소 / opened by "Privacy Policy" on the app's About screen)
+시행일 / Effective: 2026-11-30
 
 ## 한국어
 
-「펀치 상태창」(이하 "앱")의 개발자는 개인정보를 수집하지 않으며, 앱 자체는 정보를 기기 밖으로 보내지 않습니다. 다만 앱이 손 추적에 쓰는 Google의 ARCore는 아래와 같이 정보를 수집합니다.
+「상태창」(이하 "앱")의 개발자는 개인정보를 수집하지 않습니다. 앱에는 인터넷 권한이 없어 앱 자체는 정보를 기기 밖으로 보내지 않습니다.
+
+**계정**
+앱에는 계정과 로그인이 없습니다. 상태창의 이름은 누구에게나 「플레이어」로 나옵니다.
 
 **손 추적 정보**
-앱은 기기의 손 추적 권한(`android.permission.HAND_TRACKING`)을 요청합니다. 시스템의 권한 창은 이 권한을 사용자와 주변 환경에 관한 XR 데이터(영어 화면: "XR data about you and the environment around you")에 대한 접근으로 안내하지만, 앱이 그중에서 쓰는 것은 손 관절의 위치뿐입니다. 손 관절의 위치는 손바닥 소환 자세와 펀치 속도를 계산하는 데에만 기기 안에서 실시간으로 쓰이며, 저장하거나 전송하지 않습니다. 권한을 거부해도 화면 버튼으로 앱을 쓸 수 있습니다.
-
-**Google Play 서비스 AR(ARCore)**
-이 앱은 Google이 제공하는 [Google Play 서비스 AR(ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core)에서 실행되며, [Google 개인정보처리방침](https://policies.google.com/privacy)이 적용됩니다. 손 추적은 ARCore를 통해 기기 안에서 이루어집니다. Google에 따르면 ARCore는 앱이 어떤 기능을 쓰는지와 관계없이 다음 정보를 항상 수집하며, 전송할 때는 암호화(HTTPS)합니다: Google 계정에 로그인한 경우 계정 식별자, 로그인하지 않은 경우 기기 식별자, 앱·ARCore·기기의 성능과 진단 정보(배터리, 프레임 속도 등), 앱이 호출한 ARCore API 사용 정보. Google은 이 정보를 분석과 ARCore 개선에 쓰며 제3자에게 제공하지 않는다고 밝히고 있습니다([ARCore 데이터 안내](https://developers.google.com/ar/develop/play-safety-label)). 이 정보는 개발자에게 전달되지 않으며 Google 개인정보처리방침에 따라 Google이 관리합니다.
+앱은 기기의 손 추적 권한(`android.permission.HAND_TRACKING`)을 요청합니다. 손 추적은 기기의 시스템이 기기 안에서 처리하고, 앱은 그 결과인 손 관절의 위치만 받습니다. 손 관절의 위치는 손바닥을 들어 창을 여는 자세를 알아보는 데에만 실시간으로 쓰이며, 저장하거나 전송하지 않습니다. 손바닥 자세는 꼭 쓰지 않아도 되며, 화면의 버튼은 손으로 가리킨 뒤 엄지와 검지를 맞대어 누릅니다.
 
 **기기에 저장되는 정보**
-펀치 횟수, 경험치, 상위 세 개의 공격력 기록, 오늘의 몬스터 진행 상황, 연속 처치 일수, 모은 전설 아이템 표시가 앱 전용 저장 공간에만 저장됩니다. 이 정보는 사람을 식별하지 않으며, 클라우드 백업과 새 기기로의 데이터 전송에서 제외됩니다. 앱을 삭제하거나 설정에서 앱 데이터를 지우면 함께 삭제됩니다.
+다음 정보가 앱 전용 저장 공간에만 저장됩니다.
+- 앱이 센 기록: 창을 연 날의 수, 연속으로 연 날의 수, 창을 연 횟수(오늘 연 횟수 포함), 창을 띄워 둔 시간, 마지막으로 연 날짜, 이른 아침과 밤에 창을 연 날의 수, 경험치
+- 얻은 칭호와 달고 있는 칭호, 고른 소환 연출
+- 설정: 소리, 연출 세기, 움직임 줄이기, 언어
+
+이 정보는 사람을 식별하지 않으며, 클라우드 백업과 새 기기로의 데이터 전송에서 제외됩니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 함께 삭제됩니다.
 
 **전송과 제3자 제공**
-앱 자체에는 인터넷 권한이 없어 앱이 직접 기기 밖으로 보내는 정보는 없습니다. ARCore(Google Play 서비스 AR)는 별도의 앱으로, 위의 정보를 Google에 보냅니다. 앱에는 계정, 광고, 인앱 결제가 없고 개발자가 넣은 분석 도구도 없으며, 개발자는 제3자에게 정보를 제공하지 않습니다. 앱 구매는 Google Play가 처리하며, 앱은 결제 정보를 받지 않습니다.
+앱 자체는 기기 밖으로 정보를 보내지 않습니다. 앱에는 광고, 인앱 결제, 개발자가 넣은 분석 도구나 오류 보고 도구가 없으며, 개발자는 제3자에게 정보를 제공하지 않습니다. 「개인정보처리방침」을 누르면 이 페이지가 기기의 브라우저에서 열립니다. 앱 구매는 Google Play가 처리하며, 앱은 결제 정보를 받지 않습니다.
 
 **아동**
 앱은 아동을 대상으로 하지 않으며, 개발자는 아동의 정보를 수집하지 않습니다.
@@ -29,23 +41,28 @@
 이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.
 
 **문의**
-이메일: summer.riversound@gmail.com
+Google Play 스토어 등록정보에 적힌 개발자 이메일로 연락해 주세요: summer.riversound@gmail.com
 
 ## English
 
-The developer of Punch Status Window ("the app") collects no personal data, and the app itself sends nothing off the device. Google's ARCore, which the app uses for hand tracking, collects the data listed below.
+The developer of 상태창 (Status Window, "the app") collects no personal data. The app has no internet permission, so the app itself sends nothing off the device.
+
+**Accounts**
+The app has no account or login. The status window calls everyone "Player".
 
 **Hand tracking**
-The app requests the device's hand tracking permission (`android.permission.HAND_TRACKING`). The system's permission prompt describes it as access to "XR data about you and the environment around you"; of that, the app uses only the positions of your hand joints. Hand joint positions are used in real time, on the device, only to detect the palm summon pose and to compute punch speed. They are never stored or transmitted. If you deny the permission, the app still works with on-screen buttons.
-
-**Google Play Services for AR (ARCore)**
-This application runs on [Google Play Services for AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy). Hand tracking runs through ARCore on the device. According to Google, ARCore always collects the following, whichever of its features an app uses, encrypted in transit (HTTPS): Google account identifiers if you are signed in to a Google account, device identifiers if you are not, performance and other diagnostic data about the app, ARCore and the device (such as battery life and frame rate), and data about the ARCore API calls the app makes. Google states it uses this data for analytics and to improve AR experiences and does not share it with third parties ([ARCore data disclosure](https://developers.google.com/ar/develop/play-safety-label)). This data does not reach the developer; Google handles it under the Google Privacy Policy.
+The app requests the device's hand tracking permission (`android.permission.HAND_TRACKING`). Hand tracking is processed on the device by the system; the app receives only the resulting positions of your hand joints. They are used in real time only to recognise the raised-palm pose that opens the window, and are never stored or transmitted. The palm pose is optional; the on-screen buttons are pressed by pointing with your hand and pinching.
 
 **Data stored on the device**
-Your punch count, XP, top three attack power records, today's monster progress, kill streak and collected legendary item flags are stored only in the app's private storage. This data does not identify you and is excluded from cloud backups and from device-to-device transfer. It is deleted when you uninstall the app or clear its data in settings.
+The following is stored only in the app's private storage:
+- What the app counts: days you opened the window, days in a row, times you opened it (including today), how long it was up, the last day you opened it, days you opened it early in the morning and at night, and EXP
+- Titles earned and the one you wear, and the summon effect you picked
+- Settings: sound, effect strength, reduce motion, language
+
+This data does not identify you and is excluded from cloud backups and from device-to-device transfer. It is deleted when you uninstall the app or clear its data in the device settings.
 
 **Transmission and third parties**
-The app itself has no internet permission, so it sends nothing off the device directly. ARCore (Google Play Services for AR) is a separate app and sends the data above to Google. There are no accounts, ads or in-app purchases and no analytics added by the developer, and the developer shares no data with third parties. The app purchase is handled by Google Play; the app never receives payment details.
+The app itself sends nothing off the device. There are no ads, no in-app purchases, and no analytics or crash reporting added by the developer, and the developer shares no data with third parties. "Privacy Policy" opens this page in the device's browser. The app purchase is handled by Google Play; the app never receives payment details.
 
 **Children**
 The app is not directed at children, and the developer does not collect children's data.
@@ -54,4 +71,4 @@ The app is not directed at children, and the developer does not collect children
 If this policy changes, the new version will be posted on this page with a new effective date.
 
 **Contact**
-Email: summer.riversound@gmail.com
+Write to the developer email shown on the app's Google Play listing: summer.riversound@gmail.com
