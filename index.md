@@ -7,4 +7,4 @@
 - [상태창 / Status Window](xr-status-window/)
 - [Cutbench: XR Video Editor](xr-video-editor/)
 - [Trail Lens](trail-lens/)
-- [Deskloom — privacy policy](xr-virtual-desktop/privacy/)
+- [Deskloom](xr-virtual-desktop/)
