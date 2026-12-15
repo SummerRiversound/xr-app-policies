@@ -8,3 +8,5 @@
 - [Cutbench: XR Video Editor](xr-video-editor/)
 - [Trail Lens](trail-lens/)
 - [Deskloom](xr-virtual-desktop/)
+
+[이용약관 / Terms of Service](terms/)
